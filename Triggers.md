@@ -17,6 +17,8 @@ You can also specify no maximum by checking the *Infinite Maximum Bits* option. 
 ## Subscription Triggers
 Enabling *Trigger by Subs* will cause its actions to fire when someone subscribes to your channel in the specified way.
 
+![Subscription Triggers](https://i.imgur.com/UA1SeTX.png)
+
 *First time subs*, as expected, will fire if the person is subbing for the first time.
 
 *Resubs*, as expected, will only fire if someone is subscribing who has subscribed in the past.
