@@ -4,6 +4,8 @@ Welcome to the ToolkitCreator wiki!
 
 Github Releases - None currently
 
+[ToolkitCore Wiki](https://github.com/hodldeeznuts/ToolkitCore/wiki)
+
 # Streamer Pages
 ***
 * [Events](https://github.com/hodldeeznuts/ToolkitCreator/wiki/Events)
