@@ -6,6 +6,9 @@ Github Releases - None currently
 
 # Streamer Pages
 ***
+* [Events](https://github.com/hodldeeznuts/ToolkitCreator/wiki/Events)
+* [Triggers](https://github.com/hodldeeznuts/ToolkitCreator/wiki/Triggers)
+* [Actions](https://github.com/hodldeeznuts/ToolkitCreator/wiki/Actions)
 
 # Developer Pages
 ***
